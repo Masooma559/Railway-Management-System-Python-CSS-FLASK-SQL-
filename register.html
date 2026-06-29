@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Register - RMS{% endblock %}
+{% block content %}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 bg-dark text-white p-4 rounded">
+            <h2 class="mb-4 text-center">Register</h2>
+            {% with messages = get_flashed_messages() %}
+              {% if messages %}
+                <div class="alert alert-warning">{{ messages[0] }}</div>
+              {% endif %}
+            {% endwith %}
+            <form method="POST">
+                <div class="mb-3">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" name="fullname" id="fullname" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label for="password">Password</label>
+                    <input type="password" name="password" id="password" class="form-control" required>
+                    <small class="form-text text-muted">
+                        Must include uppercase, lowercase, number, special character & be 7+ characters.
+                    </small>
+                </div>
+                <div class="mb-3">
+                    <label for="phone">Phone</label>
+                    <input type="text" name="phone" id="phone" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Register</button>
+            </form>
+            <div class="text-center mt-3">
+                <a href="/login" class="text-light">Already have an account? Login</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

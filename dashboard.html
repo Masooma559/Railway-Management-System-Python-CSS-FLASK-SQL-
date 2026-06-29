@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Dashboard - RMS{% endblock %}
+
+{% block content %}
+<div class="container mt-5 text-white">
+  <h2 class="mb-4">User Dashboard</h2>
+  <div class="row g-4">
+    <!-- View Trains & Routes -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">View Trains &amp; Routes</h5>
+          <p class="card-text flex-grow-1">Browse all trains and their respective routes.</p>
+          <a href="/trains" class="btn btn-secondary mt-auto">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Search Trains -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Search Trains</h5>
+          <p class="card-text flex-grow-1">Find trains by station, date, or time.</p>
+          <a href="/search" class="btn btn-secondary mt-auto">Search</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Book Tickets -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Book Tickets</h5>
+          <p class="card-text flex-grow-1">Select a train, choose seats, and book.</p>
+          <a href="/book" class="btn btn-secondary mt-auto">Book Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking History -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Booking History</h5>
+          <p class="card-text flex-grow-1">View your past and upcoming bookings.</p>
+          <a href="/history" class="btn btn-secondary mt-auto">View History</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Give Feedback -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Give Feedback</h5>
+          <p class="card-text flex-grow-1">Share your experience with us.</p>
+          <a href="/feedback" class="btn btn-secondary mt-auto">Submit Feedback</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

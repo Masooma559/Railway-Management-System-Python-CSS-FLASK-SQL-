@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}Admin Dashboard - RMS{% endblock %}
+
+{% block content %}
+<div class="container mt-5 text-white">
+  <h2 class="mb-4">Admin Dashboard</h2>
+  <div class="row g-4">
+    <!-- Manage Trains & Routes -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Trains &amp; Routes</h5>
+          <p class="card-text flex-grow-1">View, add, or edit trains and their routes.</p>
+          <a href="/admin/trains" class="btn btn-secondary mt-auto">Manage</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Manage Stations -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Stations</h5>
+          <p class="card-text flex-grow-1">View, add, or edit station information.</p>
+          <a href="/admin/stations" class="btn btn-secondary mt-auto">Manage</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Manage Schedules -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Schedules</h5>
+          <p class="card-text flex-grow-1">Create or modify train schedules.</p>
+          <a href="/admin/schedules" class="btn btn-secondary mt-auto">Manage</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- View Bookings -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Bookings</h5>
+          <p class="card-text flex-grow-1">See all passenger bookings.</p>
+          <a href="/admin/bookings" class="btn btn-secondary mt-auto">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- View Payments -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Payments</h5>
+          <p class="card-text flex-grow-1">Review payment statuses.</p>
+          <a href="/admin/payments" class="btn btn-secondary mt-auto">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- View Feedback -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card bg-dark text-white h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Feedback</h5>
+          <p class="card-text flex-grow-1">Read user feedback.</p>
+          <a href="/admin/feedback" class="btn btn-secondary mt-auto">View</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
